@@ -1,14 +1,14 @@
-<p align="center"><img src=".github/assets/readme-hero.svg" alt="Original RHEN project illustration" width="100%" /></p>
+<p align="center"><img src=".github/assets/readme-hero.svg" alt="Vesper Legacy banner with a stylized financial research chart" width="100%" /></p>
 
-# RHEN
+# Vesper Legacy
 
-> **Public documentation note · November 3, 2026:** This is research and execution software, not a public brokerage product, profitability claim, or instruction to enable live trading. Review current branch, broker eligibility, risk controls and infrastructure independently; older Railway-era deployment references may be historical.
+Vesper Legacy preserves historical deterministic market-research and execution software developed under the RHEN name. The repository serves as a historical research reference. The historical commands, identifiers, and operational notes below document that system.
 
-[Current research branches](https://github.com/devonalanakins/rhen/pulls) · [Security](SECURITY.md)
+[Repository history](https://github.com/devonalanakins/vesper-legacy/commits/main/) · [Pull requests](https://github.com/devonalanakins/vesper-legacy/pulls) · [Security](SECURITY.md)
 
-RHEN is an independent market-research and deterministic automated-execution project. It is separate from Anevum's creative studio.
+The independent [Rhen programming-language project](https://github.com/devonalanakins/rhen) has its own source and development history. Treat the sections below as historical documentation. Any use of the execution software requires a separate review of the code, broker configuration, and operational safeguards.
 
-## Current build
+## Historical system capabilities
 
 The service runs guarded long-only intraday scanners for a configured universe of US equities or ETFs. It supports both the original opening-range/VWAP mode and a rolling momentum/VWAP mode intended for shorter, repeatable intraday trades. It can:
 
